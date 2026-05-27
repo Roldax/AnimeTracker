@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Anime Tracker</string>
+    <string name="welcome_back">¡Bienvenido a Anime Tracker!</string>
+    <string name="login_subtitle">Inicia sesión para continuar</string>
+    <string name="username">Usuario</string>
+    <string name="password">Contraseña</string>
+    <string name="login_button">Iniciar Sesión</string>
+    <string name="register_button">Registrar</string>
+    <string name="error_invalid_credentials">Usuario o contraseña incorrectos</string>
+    <string name="error_empty_fields">Por favor, rellena todos los campos</string>
+    <string name="error_user_exists">El usuario ya existe</string>
+    <string name="success_register">Usuario registrado con éxito. Ahora puedes iniciar sesión.</string>
+
+    <!-- Estados de publicación -->
+    <string name="status_airing">En emisión</string>
+    <string name="status_finished">Finalizado</string>
+    <string name="status_upcoming">Próximamente</string>
+
+    <!-- Estados de visualización del usuario -->
+    <string name="viewing_status_not_started">Sin empezar</string>
+    <string name="viewing_status_plan_to_watch">Pendiente</string>
+    <string name="viewing_status_watching">Viendo</string>
+    <string name="viewing_status_completed">Completado</string>
+</resources>
